@@ -2,6 +2,11 @@
 
 <p align="center"><b><i>Sorting integers with two stacks and a restricted instruction set.</i></b></p>
 
+<p align="center"><img src="docs/assets/demo.png" alt="Actual emitted instructions and verified replay of both stacks." width="760"></p>
+
+*Actual emitted instructions and verified replay of both stacks. Terminal transcript rendered as PNG.*
+
+
 ## Overview
 
 A 42 algorithm project in C. The program accepts a list of unique integers and prints a sequence of stack operations that sorts them in ascending order. The implementation uses coordinate compression and radix sort for larger inputs, smaller-case sorts, and a circular doubly linked list with a sentinel.
@@ -17,10 +22,6 @@ make
 ```
 
 The result is a sequence of operations, one per line. The project links against `libft` from the repository root.
-
-
-
-![image](https://github.com/riceset/push_swap/assets/48802655/ba5606d3-586a-43ae-a8a3-2f8bc03078d3)
 
 ## Example: sorting three numbers
 
