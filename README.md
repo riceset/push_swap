@@ -22,6 +22,22 @@ The result is a sequence of operations, one per line. The project links against 
 
 ![image](https://github.com/riceset/push_swap/assets/48802655/ba5606d3-586a-43ae-a8a3-2f8bc03078d3)
 
+## Example: sorting three numbers
+
+```sh
+$ ./push_swap 3 2 1
+sa
+rra
+```
+
+Actual output from the compiled program. The two instructions transform stack A as follows:
+
+| Step | Stack A (top first) |
+| --- | --- |
+| Initial | 3, 2, 1 |
+| `sa` | 2, 3, 1 |
+| `rra` | 1, 2, 3 |
+
 ## Operations
 
 | Instruction | Meaning |
